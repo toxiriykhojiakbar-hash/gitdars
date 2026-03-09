@@ -1,0 +1,304 @@
+{
+"products": [
+{
+"id": 1,
+"title": "Wireless Headphones Pro",
+"price": 820000,
+"oldPrice": 900000,
+"rating": 4.8,
+"reviews": 540,
+"image": "https://images.pexels.com/photos/3394650/pexels-photo-3394650.jpeg",
+"description": "High quality wireless stereo headphones"
+},
+{
+"id": 2,
+"title": "Gaming Mouse RGB Pro",
+"price": 120000,
+"oldPrice": 150000,
+"rating": 4.7,
+"reviews": 320,
+"image": "https://images.pexels.com/photos/2115257/pexels-photo-2115257.jpeg",
+"description": "High precision RGB gaming mouse"
+},
+{
+"id": 3,
+"title": "Mechanical Keyboard RGB",
+"price": 540000,
+"oldPrice": 600000,
+"rating": 4.9,
+"reviews": 780,
+"image": "https://images.pexels.com/photos/841228/pexels-photo-841228.jpeg",
+"description": "RGB mechanical gaming keyboard"
+},
+{
+"id": 4,
+"title": "Smart Fitness Watch Pro",
+"price": 690000,
+"oldPrice": 750000,
+"rating": 4.8,
+"reviews": 430,
+"image": "https://images.pexels.com/photos/437037/pexels-photo-437037.jpeg",
+"description": "Smart watch with fitness tracking"
+},
+{
+"id": 5,
+"title": "Laptop Travel Backpack",
+"price": 310000,
+"oldPrice": 360000,
+"rating": 4.7,
+"reviews": 290,
+"image": "https://images.pexels.com/photos/2905238/pexels-photo-2905238.jpeg",
+"description": "Durable laptop travel backpack"
+},
+{
+"id": 6,
+"title": "Ceramic Coffee Mug Cup",
+"price": 45000,
+"oldPrice": 55000,
+"rating": 4.6,
+"reviews": 210,
+"image": "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg",
+"description": "Classic ceramic coffee mug"
+},
+{
+"id": 7,
+"title": "Kitchen Knife Set Steel",
+"price": 420000,
+"oldPrice": 480000,
+"rating": 4.8,
+"reviews": 350,
+"image": "https://images.pexels.com/photos/4226896/pexels-photo-4226896.jpeg",
+"description": "Professional steel knife set"
+},
+{
+"id": 8,
+"title": "Electric Water Kettle Pro",
+"price": 260000,
+"oldPrice": 300000,
+"rating": 4.8,
+"reviews": 370,
+"image": "https://images.pexels.com/photos/5824537/pexels-photo-5824537.jpeg",
+"description": "Fast boiling electric kettle"
+},
+{
+"id": 9,
+"title": "Portable Bluetooth Speaker",
+"price": 390000,
+"oldPrice": 440000,
+"rating": 4.8,
+"reviews": 610,
+"image": "https://images.pexels.com/photos/63703/pexels-photo-63703.jpeg",
+"description": "Portable bluetooth speaker"
+},
+{
+"id": 10,
+"title": "USB Flash Drive 64GB",
+"price": 85000,
+"oldPrice": 100000,
+"rating": 4.7,
+"reviews": 420,
+"image": "https://images.pexels.com/photos/1591060/pexels-photo-1591060.jpeg",
+"description": "High speed 64GB flash drive"
+},
+{
+"id": 11,
+"title": "Running Sport Shoes Pro",
+"price": 620000,
+"oldPrice": 700000,
+"rating": 4.8,
+"reviews": 910,
+"image": "https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg",
+"description": "Comfortable running sport shoes"
+},
+{
+"id": 12,
+"title": "Leather Wallet Men Pro",
+"price": 160000,
+"oldPrice": 200000,
+"rating": 4.7,
+"reviews": 280,
+"image": "https://images.pexels.com/photos/2079438/pexels-photo-2079438.jpeg",
+"description": "Premium leather wallet"
+},
+{
+"id": 13,
+"title": "Wireless Phone Charger",
+"price": 210000,
+"oldPrice": 250000,
+"rating": 4.7,
+"reviews": 390,
+"image": "https://images.pexels.com/photos/4526417/pexels-photo-4526417.jpeg",
+"description": "Fast wireless phone charger"
+},
+{
+"id": 14,
+"title": "Laptop Stand Holder Pro",
+"price": 180000,
+"oldPrice": 220000,
+"rating": 4.6,
+"reviews": 260,
+"image": "https://images.pexels.com/photos/5082566/pexels-photo-5082566.jpeg",
+"description": "Adjustable aluminum laptop stand"
+},
+{
+"id": 15,
+"title": "Power Bank 20000mAh Pro",
+"price": 280000,
+"oldPrice": 320000,
+"rating": 4.8,
+"reviews": 720,
+"image": "https://images.pexels.com/photos/4526415/pexels-photo-4526415.jpeg",
+"description": "Fast charging power bank"
+},
+{
+"id": 16,
+"title": "Camera Tripod Stand Pro",
+"price": 95000,
+"oldPrice": 120000,
+"rating": 4.7,
+"reviews": 200,
+"image": "https://images.pexels.com/photos/51383/photo-camera-subject-photographer-51383.jpeg",
+"description": "Adjustable camera tripod stand"
+},
+{
+"id": 17,
+"title": "LED Desk Lamp Light",
+"price": 140000,
+"oldPrice": 180000,
+"rating": 4.8,
+"reviews": 310,
+"image": "https://images.pexels.com/photos/112811/pexels-photo-112811.jpeg",
+"description": "Modern LED desk lamp"
+},
+{
+"id": 18,
+"title": "Ergonomic Office Chair",
+"price": 1450000,
+"oldPrice": 1600000,
+"rating": 4.9,
+"reviews": 150,
+"image": "https://images.pexels.com/photos/1957478/pexels-photo-1957478.jpeg",
+"description": "Comfortable office chair"
+},
+{
+"id": 19,
+"title": "Kitchen Blender Mixer",
+"price": 470000,
+"oldPrice": 520000,
+"rating": 4.7,
+"reviews": 340,
+"image": "https://images.pexels.com/photos/4055055/pexels-photo-4055055.jpeg",
+"description": "Multi function blender"
+},
+{
+"id": 20,
+"title": "Fitness Dumbbells Set",
+"price": 350000,
+"oldPrice": 400000,
+"rating": 4.8,
+"reviews": 290,
+"image": "https://images.pexels.com/photos/949130/pexels-photo-949130.jpeg",
+"description": "Home workout dumbbells"
+},
+{
+"id": 21,
+"title": "Gaming Chair Comfort",
+"price": 2100000,
+"oldPrice": 2300000,
+"rating": 4.9,
+"reviews": 180,
+"image": "https://images.pexels.com/photos/777001/pexels-photo-777001.jpeg",
+"description": "Comfortable gaming chair"
+},
+{
+"id": 22,
+"title": "Travel Suitcase Bag",
+"price": 780000,
+"oldPrice": 850000,
+"rating": 4.7,
+"reviews": 240,
+"image": "https://images.pexels.com/photos/1008155/pexels-photo-1008155.jpeg",
+"description": "Durable travel suitcase"
+},
+{
+"id": 23,
+"title": "Ceramic Plate Set",
+"price": 230000,
+"oldPrice": 270000,
+"rating": 4.6,
+"reviews": 190,
+"image": "https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg",
+"description": "Kitchen ceramic plate set"
+},
+{
+"id": 24,
+"title": "Digital Kitchen Scale",
+"price": 120000,
+"oldPrice": 150000,
+"rating": 4.7,
+"reviews": 260,
+"image": "https://www.flipkart.com/full-image-view",
+"description": "Electronic kitchen scale"
+},
+{
+"id": 25,
+"title": "Air Humidifier Device",
+"price": 300000,
+"oldPrice": 350000,
+"rating": 4.7,
+"reviews": 310,
+"image": "https://images.pexels.com/photos/3952234/pexels-photo-3952234.jpeg",
+"description": "Portable air humidifier"
+},
+{
+"id": 26,
+"title": "Electric Toothbrush Pro",
+"price": 240000,
+"oldPrice": 280000,
+"rating": 4.8,
+"reviews": 330,
+"image": "https://images.pexels.com/photos/4465124/pexels-photo-4465124.jpeg",
+"description": "Rechargeable electric toothbrush"
+},
+{
+"id": 27,
+"title": "Ring Light Studio",
+"price": 220000,
+"oldPrice": 260000,
+"rating": 4.8,
+"reviews": 410,
+"image": "https://images.pexels.com/photos/428364/pexels-photo-428364.jpeg",
+"description": "LED ring light lamp"
+},
+{
+"id": 28,
+"title": "Smartphone Gimbal Stabilizer",
+"price": 880000,
+"oldPrice": 950000,
+"rating": 4.9,
+"reviews": 220,
+"image": "https://images.pexels.com/photos/3945659/pexels-photo-3945659.jpeg",
+"description": "Phone video stabilizer"
+},
+{
+"id": 29,
+"title": "Tablet Device Pro",
+"price": 1850000,
+"oldPrice": 2000000,
+"rating": 4.8,
+"reviews": 340,
+"image": "https://images.pexels.com/photos/1334597/pexels-photo-1334597.jpeg",
+"description": "Portable tablet device"
+},
+{
+"id": 30,
+"title": "USB-C Fast Charger",
+"price": 210000,
+"oldPrice": 250000,
+"rating": 4.9,
+"reviews": 510,
+"image": "https://images.pexels.com/photos/4219862/pexels-photo-4219862.jpeg",
+"description": "USB-C fast wall charger"
+}
+]
+}
